@@ -1,0 +1,6 @@
+{
+  "name": "בוטיק אופנה STUDIO",
+  "description": "חנות בוטיק יוקרתית לאופנה ועיצוב עם לוגו מעגל חופשי בעבודת יד.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
